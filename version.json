@@ -1,7 +1,7 @@
 {
-    "versionCode":  32,
-    "versionName":  "3.3.0",
+    "versionCode":  33,
+    "versionName":  "3.4.0",
     "apkUrl":  "https://raw.githubusercontent.com/pratikdetval3Core/zycor-app-update/main/Zycor-India.apk",
-    "sha256":  "cc8df25d7a5abed84b930e2e7f0a787b6d00cc47b2ebfd643ba490479eed50d5",
-    "notes":  "Zoho Books now opens inside the app: lists and entries load without a page change, and Back is instant."
+    "sha256":  "b6aa48c46efc8ab4e028a4ea63572bce179ea1cc22b81be34a55808c413f5d51",
+    "notes":  "Blue header on home, Zoho sync in top bar, table lists, new quote/invoice and bank transaction screens, Switch user removed."
 }
