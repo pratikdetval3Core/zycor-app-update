@@ -1,7 +1,7 @@
 {
-    "versionCode":  34,
-    "versionName":  "3.5.0",
+    "versionCode":  35,
+    "versionName":  "3.6.0",
     "apkUrl":  "https://raw.githubusercontent.com/pratikdetval3Core/zycor-app-update/main/Zycor-India.apk",
-    "sha256":  "0ef00c62648f084f8eaf046f7a04c5187734bd12c43af8faa101ce990e052157",
-    "notes":  "Zoho lists as a table (Date, Customer, Number, Amount). Quote, invoice and purchase order screens laid out like the printed document."
+    "sha256":  "a60ed03a22394915be0ed623f1f812d882a478606b0b48ddf1f63aa4b7becf71",
+    "notes":  "New LinkedIn blue colour across the app, including the app icon and splash screen."
 }
