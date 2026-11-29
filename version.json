@@ -1,7 +1,7 @@
 {
-    "versionCode":  33,
-    "versionName":  "3.4.0",
+    "versionCode":  34,
+    "versionName":  "3.5.0",
     "apkUrl":  "https://raw.githubusercontent.com/pratikdetval3Core/zycor-app-update/main/Zycor-India.apk",
-    "sha256":  "b6aa48c46efc8ab4e028a4ea63572bce179ea1cc22b81be34a55808c413f5d51",
-    "notes":  "Blue header on home, Zoho sync in top bar, table lists, new quote/invoice and bank transaction screens, Switch user removed."
+    "sha256":  "0ef00c62648f084f8eaf046f7a04c5187734bd12c43af8faa101ce990e052157",
+    "notes":  "Zoho lists as a table (Date, Customer, Number, Amount). Quote, invoice and purchase order screens laid out like the printed document."
 }
