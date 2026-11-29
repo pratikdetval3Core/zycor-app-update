@@ -1,7 +1,7 @@
 {
-    "versionCode":  35,
-    "versionName":  "3.6.0",
+    "versionCode":  36,
+    "versionName":  "3.7.0",
     "apkUrl":  "https://raw.githubusercontent.com/pratikdetval3Core/zycor-app-update/main/Zycor-India.apk",
-    "sha256":  "a60ed03a22394915be0ed623f1f812d882a478606b0b48ddf1f63aa4b7becf71",
-    "notes":  "New LinkedIn blue colour across the app, including the app icon and splash screen."
+    "sha256":  "39cbbb7ce9f133f25a2b0968ba018668e8ecf237d2cbd4cc50574149e8c84481",
+    "notes":  "Invoices, quotes, orders, payment receipts and vouchers drawn on the Zycor letterhead like the printed invoice."
 }
