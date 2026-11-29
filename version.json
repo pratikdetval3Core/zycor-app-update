@@ -1,7 +1,7 @@
 {
-    "versionCode":  36,
-    "versionName":  "3.7.0",
+    "versionCode":  37,
+    "versionName":  "3.7.1",
     "apkUrl":  "https://raw.githubusercontent.com/pratikdetval3Core/zycor-app-update/main/Zycor-India.apk",
-    "sha256":  "39cbbb7ce9f133f25a2b0968ba018668e8ecf237d2cbd4cc50574149e8c84481",
-    "notes":  "Invoices, quotes, orders, payment receipts and vouchers drawn on the Zycor letterhead like the printed invoice."
+    "sha256":  "7fffe3aff9ca581b765538da5985bdf8aacba741d6b1b9ed8199f97b99a5148f",
+    "notes":  "Sales Orders is now Proforma Invoice. Fixed a list sometimes showing the old layout."
 }
